@@ -5,7 +5,7 @@ def get_wifi_passwords():
     profiles_data = subprocess.check_output(['netsh', 'wlan', 'show', 'profiles']).decode('utf-8').split('\n')
     profiles = [i.split(":")[1].strip() for i in profiles_data if "All User Profile" in i]
 
-    # Get passwords for each profile
+    #  passwords for each profile
     for profile in profiles:
         try:
             details = subprocess.check_output(['netsh', 'wlan', 'show', 'profile', profile, 'key=clear']).decode('utf-8').split('\n')

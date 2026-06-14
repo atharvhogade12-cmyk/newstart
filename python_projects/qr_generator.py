@@ -6,7 +6,7 @@ print("--- EASY QR CODE MAKER ---")
 # This could be a website like ://google.com or just a secret message
 data = input("Paste your link or text here: ")
 
-# 2. Use the library to make the QR code "image"
+# 2.library to make the QR code "image"
 # Beginners usually use the default settings
 img = qrcode.make(data)
 

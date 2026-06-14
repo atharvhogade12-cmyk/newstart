@@ -1,6 +1,6 @@
 import time
 import sys
-
+#clock
 try:
     while True:
         current_time = time.strftime('%H:%M:%S %p')

@@ -4,7 +4,7 @@ import random
 secret_number = random.randint(1, 100)
 tries = 0
 
-print("--- WELCOME TO THE GUESSING GAME ---")
+print("WELCOME TO THE GUESSING GAME ---")
 print("I am thinking of a number between 1 and 100.")
 
 # 2. Keep asking the user until they get it right

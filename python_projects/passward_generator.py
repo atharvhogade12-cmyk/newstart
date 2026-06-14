@@ -1,6 +1,6 @@
 import random
 
-# List all the characters we want to use
+# List all the characters 
 # A beginner would often type these out manually
 letters = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
 numbers = "1234567890"

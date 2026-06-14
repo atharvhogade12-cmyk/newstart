@@ -14,7 +14,7 @@ while True:
     
     if answer == "1":
         print("Here is your list:")
-        print(my_list) # Beginners usually just print the whole list at once
+        print(my_list) #  usually t print the whole list at once
         
     if answer == "2":
         thing = input("What do you want to add? ")

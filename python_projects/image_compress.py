@@ -3,7 +3,7 @@ import os
 
 def reduce_image_size(input_path, output_path, scale_percent, quality_level):
     try:
-        # Open the original image
+        # 01Open original image
         with Image.open(input_path) as img:
             # Calculate new dimensions
             width, height = img.size

@@ -1,7 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 
-print("--- FETCHING DAILY QUOTES ---")
+print(" FETCHING DAILY QUOTES ---")
 
 
 url = "http://quotes.toscrape.com"

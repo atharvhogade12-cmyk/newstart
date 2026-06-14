@@ -15,7 +15,7 @@ print("Recording... Press 'q' to stop.")
 
 try:
     while True:
-        # Take a screenshot
+        # Take  screenshot
         img = pyautogui.screenshot()
         
         # Convert the screenshot to a numpy array (OpenCV format)

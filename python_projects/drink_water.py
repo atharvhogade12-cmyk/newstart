@@ -7,7 +7,7 @@ print("I will remind you to drink water every hour.")
 # 3600 seconds = 1 hour
 # For testing, you can change this to 10 so it alerts every 10 seconds
 reminder_interval = 10
-
+#projects
 while True:
     # Trigger the Windows notification
     notification.notify(

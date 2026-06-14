@@ -11,7 +11,7 @@ try:
     # We use a 10-second timeout so the program doesn't hang forever
     response = requests.get(url, timeout=10)
 
-    # 3. Check the status code
+    # 03 Check the status code
     if response.status_code == 200:
         print("Success! The website is UP.")
     else:

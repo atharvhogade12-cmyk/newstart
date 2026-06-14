@@ -1,7 +1,7 @@
 import os
 import shutil
 
-# 1. Tell Python which folder to clean up
+# 01 Tell Python which folder to clean up
 # For Windows, use double backslashes like "C:\\Users\\YourName\\Downloads"
 path = input("Enter the full path of the folder to organize: ")
 
